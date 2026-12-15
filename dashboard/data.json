@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T04:52:54.322241+00:00",
+  "generated_at": "2026-12-15T11:14:30.121304+00:00",
   "total_runs": 100,
   "posted": 0,
   "failed": 0,
@@ -9,6 +9,19 @@
   "success_rate": 0.0,
   "topic_counts": {},
   "recent_runs": [
+    {
+      "timestamp": "2026-12-15T11:14:30.121139+00:00",
+      "topic": "y",
+      "lang": "hi",
+      "status": "failure",
+      "hook": "",
+      "category": "",
+      "media_id": "",
+      "error": "",
+      "image_source": "",
+      "reel_style": "",
+      "duration": 0
+    },
     {
       "timestamp": "2026-12-14T04:52:54.322050+00:00",
       "topic": "e",
@@ -1295,24 +1308,11 @@
       "image_source": "",
       "reel_style": "",
       "duration": 0
-    },
-    {
-      "timestamp": "2026-09-04T17:25:16.935597+00:00",
-      "topic": "n",
-      "lang": "hi",
-      "status": "failure",
-      "hook": "",
-      "category": "",
-      "media_id": "",
-      "error": "",
-      "image_source": "",
-      "reel_style": "",
-      "duration": 0
     }
   ],
   "current_run": {
-    "timestamp": "2026-12-14T04:52:54.322050+00:00",
-    "topic": "e",
+    "timestamp": "2026-12-15T11:14:30.121139+00:00",
+    "topic": "y",
     "lang": "hi",
     "status": "failure",
     "hook": "",
